@@ -1,0 +1,6 @@
+id: "custom.better-web-search"
+title: "BetterWebSearch"
+description: "Search the web keyless through a local BetterWebSearch MCP server (DuckDuckGo by default)."
+include_in_prompt: true
+require_auth: false
+aliases: ["BetterWebSearch-MCP", "free web search"]
